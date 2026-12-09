@@ -23,8 +23,9 @@ jobs:
       - name: Generate Tetris Contribution Graph
         uses: abozanona/pacman-contribution-graph@main
         with:
-          github_user_name: ${{ github.repository_owner }}
+          github_user_name: jirayuwongtomrmutl
           games: 'tetris'
+          hide_month_labels: 'false'
 
       - name: Push SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
