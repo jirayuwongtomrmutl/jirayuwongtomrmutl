@@ -12,20 +12,12 @@
 </div>
 
 
+
 <h2>My Tetris Contribution Graph</h2>
 <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/jirayuwongtomrmutl/jirayuwongtomrmutl/output/tetris-contribution-graph-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/jirayuwongtomrmutl/jirayuwongtomrmutl/output/tetris-contribution-graph.svg"
-  />
-  <img
-    alt="Tetris Contribution Graph"
-    src="https://raw.githubusercontent.com/jirayuwongtomrmutl/jirayuwongtomrmutl/output/tetris-contribution-graph.svg"
-    width="100%"
-  />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jirayuwongtomrmutl/jirayuwongtomrmutl/output-tetris/tetris-contribution-graph-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jirayuwongtomrmutl/jirayuwongtomrmutl/output-tetris/tetris-contribution-graph.svg"/>
+  <img alt="Tetris Contribution Graph" src="https://raw.githubusercontent.com/jirayuwongtomrmutl/jirayuwongtomrmutl/output-tetris/tetris-contribution-graph.svg" width="100%"/>
 </picture>
-_Generated with abozanona/pacman-contribution-graph_
+
+
